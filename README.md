@@ -1,49 +1,17 @@
-![Header](img/github-header-image.png)
+# Ardiansyah Sulistyo
 
-<p align="center">🚀 Junior Coder | Passionate about Web Development & Open Source</p>
+Fullstack and AI engineer in Indonesia. I build cinematic website templates and small tools, and I take client sites that need motion done properly.
 
----
+## What I ship
 
-### 🛠️ Skills
+- **KINETIC**, a cinematic company profile template in React, GSAP, and Three.js. Live demo: https://kinetic-profile-web-kohl.vercel.app, listing: https://aardnsyhs.gumroad.com/l/dknqqn
+- **Migration Freeze**, a replay of what a plain CREATE INDEX does to checkout traffic on a 3M-row orders table. Demo: https://migration-freeze.vercel.app, repo below.
+- Templates and automation packs on Gumroad: https://aardnsyhs.gumroad.com
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-</p>
+## Stack
 
----
+React, Next.js, TypeScript, GSAP, Three.js, Node.js, PostgreSQL, n8n.
 
-### 🌐 Connect With Me
+## Client work
 
-<p>
-  <a href="https://instagram.com/aardnsyhs" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" />
-  </a>
-  <a href="https://www.linkedin.com/in/ardiansyah-sulistyo" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  <a href="mailto:ardiansyahsulistyo@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
-</p>
-
----
-
-### 📈 GitHub Stats
-
-![Ardiansyah's GitHub stats](https://github-readme-stats.vercel.app/api?username=aardnsyhs&show_icons=true&theme=dark)
-![Ardiansyah's Streak stats](https://nirzak-streak-stats.vercel.app/?user=aardnsyhs&theme=dark)
-
-### Play Games with Me
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aardnsyhs/aardnsyhs/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aardnsyhs/aardnsyhs/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/aardnsyhs/aardnsyhs/output/pacman-contribution-graph.svg">
-</picture>
+Company profile and marketing sites, front ends with scroll motion, automation workflows. Write to founder@ardiansyah.app or find me on LinkedIn: https://www.linkedin.com/in/ardiansyah-sulistyo
